@@ -11,19 +11,18 @@ src/
 ├── layouts/
 ├── pages/
 │   ├── student/
-│   ├── professional/
+│   ├── professional/                                        
 │   └── institution/
 ├── routes/
 ├── services/
 ├── types/
 └── data/
 ```
-
 ## Run
 ```bash
 npm install
 npm run dev
-```
+```                                                                                 ##suryanshsingh
 
 Then open the local Vite URL.
 
